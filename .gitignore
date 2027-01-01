@@ -1,0 +1,35 @@
+# Build output
+bin/
+obj/
+artifacts/
+*.zip
+*.nupkg
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+
+# Runtime files: personal settings, and captured lines (game text, not to be shared)
+config.json
+captured.csv
+
+# Never commit files from the game or SMAPI
+*.dll
+*.exe
+*.pdb
+*.xnb
+
+# Secrets
+.env
+.env.*

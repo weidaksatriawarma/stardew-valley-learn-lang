@@ -1,0 +1,16 @@
+{
+  "Name": "Mandarin Capture",
+  "Author": "MandarinCapture contributors",
+  "Version": "0.1.0",
+  "Description": "Ganti bahasa dengan satu tombol, riwayat dialog dwibahasa, dan simpan kalimat untuk Anki. Fork dari Language Switcher oleh vilalotteria.",
+  "UniqueID": "MandarinCapture.MandarinCapture",
+  "EntryDll": "MandarinCapture.dll",
+  "MinimumApiVersion": "4.5.0",
+  "Dependencies": [
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "IsRequired": false
+    }
+  ],
+  "UpdateKeys": []
+}

@@ -1,0 +1,10 @@
+{
+  "save.added": "Saved for Anki",
+  "save.duplicate": "Already saved",
+  "save.nothing": "No line to save yet",
+  "config.save-key": "Save Line for Anki Hotkey",
+  "config.study-panel": "Show Pinyin and English Panel",
+  "config.study-panel-key": "Pinyin Panel Hotkey",
+  "config.labels": "Show Word List Beside Menus",
+  "config.labels-key": "Word List Hotkey"
+}

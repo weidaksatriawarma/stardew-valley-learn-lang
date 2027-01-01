@@ -1,0 +1,10 @@
+{
+  "save.added": "已保存到 Anki 列表",
+  "save.duplicate": "已经保存过了",
+  "save.nothing": "还没有可保存的台词",
+  "config.save-key": "保存台词到 Anki 的快捷键",
+  "config.study-panel": "显示拼音和英文面板",
+  "config.study-panel-key": "拼音面板快捷键",
+  "config.labels": "在菜单旁显示生词表",
+  "config.labels-key": "生词表快捷键"
+}

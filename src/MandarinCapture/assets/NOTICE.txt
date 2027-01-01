@@ -1,0 +1,5 @@
+cedict.txt.gz is CC-CEDICT, published by MDBG.
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-sa/4.0/
+The file is distributed unmodified. The MIT license of this repository does not apply to it.
